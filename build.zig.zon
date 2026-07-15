@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: (GPL-2.0-or-later OR BSD-2-Clause)
+
+.{
+    .name = .libfdt,
+    .version = "1.8.1",
+    .fingerprint = 0xd15ae822522c8f60,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "libfdt",
+        "BSD-2-Clause",
+        "GPL",
+        "README.license",
+        "README.md",
+        "VERSION.txt",
+    },
+}

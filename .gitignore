@@ -19,6 +19,8 @@ lex.yy.c
 /fdtoverlay
 /patches
 /.pc
+/.zig-cache/
+/zig-out/
 
 # cscope files
 cscope.*
